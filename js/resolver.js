@@ -1,6 +1,6 @@
 //heap é um array de [prioridade, item], ele pega rapidamente o menor ou o maior elemento de um array, mesmo com inserções constantes
 
-//insere um item no heap e depois reorganiza o array
+//insere um item no heap e depois reorganiza o array, pois
 function heapInserir(heap, item, prioridade) { //heap == array; item == número da célula; prioridade == ordena a distância
 	heap.push([prioridade, item]); //célula tal com distância tal no fim do labirinto
 	let i = heap.length - 1;
