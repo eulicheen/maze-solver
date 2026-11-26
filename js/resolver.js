@@ -1,7 +1,10 @@
-function heapInserir(heap, item, prioridade) { //heap é um array de [prioridade, item]
-	heap.push([prioridade, item]);
+//heap é um array de [prioridade, item], ele pega rapidamente o menor ou o maior elemento de um array, mesmo com inserções constantes
+
+//insere um item no heap e depois reorganiza o array
+function heapInserir(heap, item, prioridade) { //heap == array; item == número da célula; prioridade == ordena a distância
+	heap.push([prioridade, item]); //célula tal com distância tal no fim do labirinto
 	let i = heap.length - 1;
-	while (i > 0) {
+	while (i > 0) { //enqunto não ir pro ínicio
 		const pai = (i - 1) >> 1;
 		if (heap[pai][0] <= heap[i][0]) break;
 		[heap[pai], heap[i]] = [heap[i], heap[pai]];
@@ -30,7 +33,7 @@ function heapRemover(heap) {
 }
 
 // Custo de se mover para uma célula
-function custoMovimento(de, para) {
+function custoMovimento() {
 	return 1;
 }
 
